@@ -2,6 +2,12 @@
 
 **ActuRisk** is a modular Python and Streamlit analytics platform built to demonstrate insurance data engineering, actuarial mathematics, risk segmentation, exploratory frequency–severity modelling, and prospective pricing workflows on an illustrative **Indian non-life insurance portfolio** in INR (`₹`).
 
+** Live Demo:** [https://acturisk.streamlit.app](https://acturisk.streamlit.app)
+
+Explore the live ActuRisk platform to analyse synthetic insurance portfolios, evaluate actuarial KPIs, perform risk segmentation, explore predictive models, and calculate prospective premiums.
+
+**Note:** This project uses synthetic data and is intended for educational and portfolio demonstration purposes.
+
 > **Important Disclaimer:** All policy and claims data in this project are **synthetically generated** (`seed = 42`) for educational and portfolio demonstration purposes. They do **not** represent actual insurer experience, and the predictive models are **educational analytical baselines** rather than validated actuarial pricing tariffs.
 
 ---
