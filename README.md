@@ -10,6 +10,9 @@ Explore the live ActuRisk platform to analyse synthetic insurance portfolios, ev
 
 > **Important Disclaimer:** All policy and claims data in this project are **synthetically generated** (`seed = 42`) for educational and portfolio demonstration purposes. They do **not** represent actual insurer experience, and the predictive models are **educational analytical baselines** rather than validated actuarial pricing tariffs.
 
+<img width="638" height="512" alt="image" src="https://github.com/user-attachments/assets/6599291b-a4a8-44ee-b9e1-9d33cf96f6a4" />
+
+
 ---
 
 ## Table of Contents
